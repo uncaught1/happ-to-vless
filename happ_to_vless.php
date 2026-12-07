@@ -18,7 +18,7 @@ $hwid = substr(md5(strtolower($mac)), 0, 12);
 
 // Заголовки запроса к подписке
 $headers = [
-    'User-Agent: Happ/4.11.2',
+    'User-Agent: Happ/4.13.0',
     'X-Device-Os: Android',
     'X-Device-Locale: ru',
     'X-Device-Model: SM-S942B',
